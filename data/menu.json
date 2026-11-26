@@ -2213,26 +2213,78 @@
       "source_pdf": "https://sws2.maxmanager.xyz/assets/pdf/wochenplaene/mensa-esslingen-flandernstrasse_2026-11-23.pdf",
       "items": [
         {
-          "id": "a10aac0076a5e05b5d",
-          "name": "Tagessuppe",
+          "id": "7ead6f19b9f07aca2a",
+          "name": "Kürbissuppe",
           "category": "VORSPEISE",
           "is_main": false,
           "dietary": "unknown",
           "labels": [],
-          "declarations": [],
+          "declarations": [
+            {
+              "code": "La",
+              "label": "Milch und Laktose"
+            },
+            {
+              "code": "Sl",
+              "label": "Sellerie"
+            },
+            {
+              "code": "GlW",
+              "label": "Weizen"
+            }
+          ],
           "price": {
             "student_cents": 99,
             "basis": "portion"
           },
-          "nutrition": [],
-          "photo": null,
+          "nutrition": [
+            {
+              "basis": "100g",
+              "source_basis": "100 g",
+              "values": {
+                "energy_kj": {
+                  "value": 188.8,
+                  "unit": "kJ"
+                },
+                "energy_kcal": {
+                  "value": 45.0,
+                  "unit": "kcal"
+                },
+                "fat": {
+                  "value": 3.6,
+                  "unit": "g"
+                },
+                "saturated_fat": {
+                  "value": 2.0,
+                  "unit": "g"
+                },
+                "carbohydrates": {
+                  "value": 2.6,
+                  "unit": "g"
+                },
+                "sugars": {
+                  "value": 0.7,
+                  "unit": "g"
+                },
+                "protein": {
+                  "value": 0.6,
+                  "unit": "g"
+                },
+                "salt": {
+                  "value": 0.2,
+                  "unit": "g"
+                }
+              }
+            }
+          ],
+          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/2-3/se4r928m3_000324.jpg?v=1",
           "assessment": {
-            "status": "insufficient",
-            "verdict": "nicht beurteilbar",
-            "score": null,
-            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
-            "model": null,
-            "input_hash": "ae80af5355bf74a293b4cddadbb14fc74e770dd84dbc0eb34c8399a308348d33"
+            "status": "rated",
+            "verdict": "teilweise passend",
+            "score": 2,
+            "reason": "Der Speiseplan nennt „Kürbis“. Der Plan weist 0,6 g Eiweiß je 100 g aus.",
+            "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
+            "input_hash": "8c60f12269d59dc727eba60240c4c5522ced87d6a6d77656aa9030cf221c980e"
           }
         },
         {
@@ -2279,7 +2331,7 @@
               "source_basis": "100 g",
               "values": {
                 "energy_kj": {
-                  "value": 413.9,
+                  "value": 414.0,
                   "unit": "kJ"
                 },
                 "energy_kcal": {
@@ -2320,7 +2372,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Sauerkraut“. Der Plan weist 2,1 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "f06b3d1bf7fead89cd0c582f4741c73ace996f6f68c5d6de698ea2fd40b90d81"
+            "input_hash": "8ab623d5c7a4724a805cb733f51c3f1b83ed84930e0607b2dcb01f797a6fdaa8"
           }
         },
         {
@@ -2447,7 +2499,7 @@
               "source_basis": "100 g",
               "values": {
                 "energy_kj": {
-                  "value": 665.6,
+                  "value": 665.5,
                   "unit": "kJ"
                 },
                 "energy_kcal": {
@@ -2488,7 +2540,7 @@
             "score": 1,
             "reason": "Der Name nennt „Schweinebraten“. Der Plan weist 3,7 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "40fc58ed40bd38ee80f3a0919a9df71b2ed7078455263162465e5addfb9a2bfa"
+            "input_hash": "ebf18eb47fededb659b23367c435195379c540783f73a0081e91ade7acefd6f4"
           }
         },
         {
@@ -2608,26 +2660,70 @@
           }
         },
         {
-          "id": "eb4441d1ce36f1c495",
-          "name": "Tagesgemüse",
+          "id": "f2fb1a6178d36a7e4e",
+          "name": "Kaisergemüse",
           "category": "BEILAGE",
           "is_main": false,
           "dietary": "unknown",
           "labels": [],
-          "declarations": [],
+          "declarations": [
+            {
+              "code": "Sl",
+              "label": "Sellerie"
+            }
+          ],
           "price": {
             "student_cents": 99,
             "basis": "portion"
           },
-          "nutrition": [],
+          "nutrition": [
+            {
+              "basis": "100g",
+              "source_basis": "100 g",
+              "values": {
+                "energy_kj": {
+                  "value": 183.7,
+                  "unit": "kJ"
+                },
+                "energy_kcal": {
+                  "value": 44.0,
+                  "unit": "kcal"
+                },
+                "fat": {
+                  "value": 2.5,
+                  "unit": "g"
+                },
+                "saturated_fat": {
+                  "value": 1.0,
+                  "unit": "g"
+                },
+                "carbohydrates": {
+                  "value": 3.0,
+                  "unit": "g"
+                },
+                "sugars": {
+                  "value": 2.8,
+                  "unit": "g"
+                },
+                "protein": {
+                  "value": 1.9,
+                  "unit": "g"
+                },
+                "salt": {
+                  "value": 0.3,
+                  "unit": "g"
+                }
+              }
+            }
+          ],
           "photo": null,
           "assessment": {
-            "status": "insufficient",
-            "verdict": "nicht beurteilbar",
-            "score": null,
-            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
+            "status": "rated",
+            "verdict": "teilweise passend",
+            "score": 2,
+            "reason": "Der Speiseplan nennt „gemüse“. Der Plan weist 1,9 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "2587942529379f1471121b22ac6afc25de7158e5b3b3ae8da564459ebdd7f221"
+            "input_hash": "5fc225cad30307b96fd6cb508f2c14766c6bcc89e1536f570dc8fc746b7adc3e"
           }
         },
         {
@@ -6620,5 +6716,5 @@
       ]
     }
   ],
-  "last_success_at": "2026-11-26T08:01:15+00:00"
+  "last_success_at": "2026-11-26T08:10:07+00:00"
 }
