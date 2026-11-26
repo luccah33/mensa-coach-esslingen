@@ -1,0 +1,65 @@
+name: Auf GitHub Pages veröffentlichen
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - styles.css
+      - app.js
+      - data/menu.json
+      - .github/workflows/pages.yml
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: mensa-coach-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Quellenstand und mobile Oberfläche testen
+        run: |
+          python3 -m venv "$RUNNER_TEMP/mensa-test"
+          "$RUNNER_TEMP/mensa-test/bin/pip" install -r scripts/requirements.txt 'playwright==1.62.0'
+          "$RUNNER_TEMP/mensa-test/bin/python" -m unittest discover -s tests
+          node --test tests/ranking.test.js
+          "$RUNNER_TEMP/mensa-test/bin/python" tests/mobile.py
+      - name: Öffentliche App zusammenstellen
+        run: |
+          mkdir -p _site/data
+          install -m 644 index.html styles.css app.js _site/
+          install -m 644 data/menu.json _site/data/menu.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Öffentlichen Datenstand und Empfehlung auf dem Handy prüfen
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in {1..18}; do
+            if curl -fsSL --max-time 12 "${PAGE_URL%/}/data/menu.json?run=$GITHUB_RUN_ID-$attempt" -o "$RUNNER_TEMP/online.json" && cmp -s _site/data/menu.json "$RUNNER_TEMP/online.json"; then
+              "$RUNNER_TEMP/mensa-test/bin/python" tests/mobile.py --url "$PAGE_URL"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Öffentliche Menüdatei entspricht noch nicht dem geprüften Stand."
+          exit 1

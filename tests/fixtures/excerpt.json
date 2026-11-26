@@ -1,0 +1,14 @@
+{
+  "note": "Fester Testauszug ohne zugewiesenen Angebotstag. Keine Produktionsdaten.",
+  "items": [
+    {"name":"Tagessuppe","category":"VORSPEISE","diet":null,"cents":99,"basis":"portion","kcal":null},
+    {"name":"Schupfnudel-Sauerkraut-Pfanne","category":"VEGANER RENNER","diet":"vegan","cents":299,"basis":"portion","kcal":99},
+    {"name":"Gorgonzola-Nuss-Pasta mit Birne","category":"HAUPTGERICHT","diet":"vegetarisch","cents":460,"basis":"portion","kcal":163},
+    {"name":"Schweinebraten mit Rahmsauce und Spätzle","category":"HAUPTGERICHT","diet":"Schwein","cents":550,"basis":"portion","kcal":159},
+    {"name":"Salatbuffet","category":"BUFFET","diet":null,"cents":110,"basis":"100g","kcal":null},
+    {"name":"Tagesgemüse","category":"BEILAGE","diet":null,"cents":null,"basis":null,"kcal":null},
+    {"name":"Spätzle","category":"BEILAGE","diet":null,"cents":null,"basis":null,"kcal":null},
+    {"name":"Beilagensalat","category":"BEILAGE","diet":"vegan","cents":99,"basis":"portion","kcal":16},
+    {"name":"Waldbeerenquark","category":"DESSERT","diet":null,"cents":null,"basis":null,"kcal":null}
+  ]
+}

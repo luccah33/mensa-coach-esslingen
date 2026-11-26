@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#16483b">
+  <meta name="description" content="Der Speiseplan der Mensa Esslingen-Flandernstraße. Finde ein Hauptgericht nach Ausgewogenheit, Kalorien oder Preis.">
+  <title>Mensa-Coach · Esslingen-Flandernstraße</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#menu">Zum vollständigen Speiseplan</a>
+  <div class="wrap">
+    <header class="mast">
+      <div class="brand"><span class="plate-mark" aria-hidden="true"><i></i></span><h1>Mensa-Coach</h1></div>
+      <p class="location"><span class="pin" aria-hidden="true"></span>Esslingen-Flandernstraße</p>
+    </header>
+    <main>
+      <p id="loading" role="status">Speiseplan wird geladen …</p>
+      <noscript>Bitte aktiviere JavaScript, um eine Empfehlung auszuwählen. Den offiziellen Speiseplan findest du unten.</noscript>
+      <div id="dashboard" hidden>
+        <section aria-label="Angebotstag wählen" class="dates">
+          <div class="week-tools">
+            <h2 id="week-title">Angebotstage</h2>
+            <div class="arrows"><button type="button" id="prev" aria-label="Vorherige Angebotswoche">‹</button><button type="button" id="next" aria-label="Nächste Angebotswoche">›</button></div>
+          </div>
+          <div id="days" role="group" aria-label="Angebotstage"></div>
+        </section>
+        <p id="date-note" class="date-note" hidden></p>
+        <div class="decision">
+          <section class="preferences" aria-label="Empfehlung einstellen">
+            <label class="switch-row"><span>Nur vegan empfehlen</span><input type="checkbox" id="vegan" role="switch" checked><span class="switch" aria-hidden="true"></span></label>
+            <fieldset id="priorities">
+              <legend>Deine Priorität</legend>
+              <div class="segments">
+                <label><input type="radio" name="priority" value="balanced" checked><span>Ausgewogen</span></label>
+                <label><input type="radio" name="priority" value="calories"><span>Kalorien</span></label>
+                <label><input type="radio" name="priority" value="price"><span>Preis</span></label>
+              </div>
+            </fieldset>
+          </section>
+          <section class="recommend" aria-labelledby="recommend-label" aria-live="polite" aria-atomic="true">
+            <div class="recommend-body">
+              <h2 id="recommend-label"><span aria-hidden="true">✦</span> Tagesempfehlung</h2>
+              <h3 id="rec-title"></h3>
+              <div id="rec-metrics" class="metrics"></div>
+              <p id="rec-reason"></p><p id="rec-assessment"></p>
+            </div>
+            <div class="dish-photo" id="photo-wrap" hidden><img id="rec-photo" alt="" referrerpolicy="no-referrer"></div>
+          </section>
+        </div>
+        <section id="menu" aria-labelledby="menu-title">
+          <div class="menu-head"><h2 id="menu-title">Speiseplan</h2><p id="menu-count"></p></div>
+          <div id="categories"></div>
+        </section>
+      </div>
+    </main>
+    <footer><div><span>Quelle</span> <a href="https://www.studierendenwerk-stuttgart.de/essen/speiseplan">Studierendenwerk Stuttgart</a><a id="week-pdf" hidden>Wochenplan (PDF)</a></div><div><span>Datenstand</span> <time id="updated">–</time></div></footer>
+  </div>
+</body>
+</html>

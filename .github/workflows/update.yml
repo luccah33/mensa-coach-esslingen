@@ -1,0 +1,103 @@
+name: Speiseplan aktualisieren
+on:
+  schedule:
+    - cron: '15 20 * * *'
+      timezone: Europe/Berlin
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: speiseplan-aktualisieren
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    permissions:
+      contents: read
+    outputs:
+      due: ${{ steps.check.outputs.due }}
+      repair: ${{ steps.check.outputs.repair }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Berliner Kalendertage und öffentlichen Datenstand prüfen
+        id: check
+        env:
+          EVENT: ${{ github.event_name }}
+          PUBLIC_MENU: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/data/menu.json
+        run: |
+          if [ "$EVENT" = workflow_dispatch ]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=$(python3 scripts/update_menu.py --due)" >> "$GITHUB_OUTPUT"
+          fi
+          if curl -fsSL --max-time 25 "$PUBLIC_MENU?check=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/published.json" && cmp -s data/menu.json "$RUNNER_TEMP/published.json"; then
+            echo "repair=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "repair=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  refresh:
+    needs: check
+    if: needs.check.outputs.due == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Quelldaten und Entscheidungsregeln testen
+        run: |
+          python -m pip install -r scripts/requirements.txt
+          python -m unittest discover -s tests
+          node --test tests/ranking.test.js
+      - name: Modellgewichte zwischenspeichern
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ~/.cache/mensa-coach
+          key: qwen2.5-1.5b-91cad51170-q4-k-m-linux-v1
+      - name: Freie CPU-Inferenz installieren
+        continue-on-error: true
+        run: python -m pip install -r scripts/requirements-ai.txt
+      - name: Offiziellen Standort abrufen und Speisen bewerten
+        env:
+          EVENT: ${{ github.event_name }}
+          OPENBLAS_NUM_THREADS: '1'
+        run: |
+          if [ "$EVENT" = workflow_dispatch ]; then
+            python -u scripts/update_menu.py --verify-ai
+          else
+            python -u scripts/update_menu.py
+          fi
+      - name: Geprüften Datenstand speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/menu.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Speiseplan und Bewertungen aktualisieren"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+  publish:
+    needs: [check, refresh]
+    if: >-
+      always() && !cancelled() && needs.check.result == 'success' &&
+      (needs.refresh.result == 'success' ||
+       (needs.refresh.result == 'skipped' && needs.check.outputs.repair == 'true'))
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

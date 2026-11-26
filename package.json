@@ -1,0 +1,6 @@
+{
+  "name": "mensa-coach-esslingen",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test tests/ranking.test.js"}
+}
