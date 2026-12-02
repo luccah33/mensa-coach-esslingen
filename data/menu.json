@@ -639,26 +639,82 @@
       "source_pdf": "https://sws2.maxmanager.xyz/assets/pdf/wochenplaene/mensa-esslingen-flandernstrasse_2026-11-30.pdf",
       "items": [
         {
-          "id": "a10aac0076a5e05b5d",
-          "name": "Tagessuppe",
+          "id": "77f3530857cbd0aced",
+          "name": "Kartoffelsuppe",
           "category": "VORSPEISE",
           "is_main": false,
           "dietary": "unknown",
           "labels": [],
-          "declarations": [],
+          "declarations": [
+            {
+              "code": "3",
+              "label": "(3) mit Antioxidationsmittel"
+            },
+            {
+              "code": "La",
+              "label": "Milch und Laktose"
+            },
+            {
+              "code": "Sl",
+              "label": "Sellerie"
+            },
+            {
+              "code": "Sw",
+              "label": "Schwefeldioxid (\"SO2\") und Sulfite (> 10mg/kg oder 10mg/l, als SO2)"
+            }
+          ],
           "price": {
             "student_cents": 99,
             "basis": "portion"
           },
-          "nutrition": [],
-          "photo": null,
+          "nutrition": [
+            {
+              "basis": "100g",
+              "source_basis": "100 g",
+              "values": {
+                "energy_kj": {
+                  "value": 152.8,
+                  "unit": "kJ"
+                },
+                "energy_kcal": {
+                  "value": 36.0,
+                  "unit": "kcal"
+                },
+                "fat": {
+                  "value": 1.3,
+                  "unit": "g"
+                },
+                "saturated_fat": {
+                  "value": 0.8,
+                  "unit": "g"
+                },
+                "carbohydrates": {
+                  "value": 5.0,
+                  "unit": "g"
+                },
+                "sugars": {
+                  "value": 0.6,
+                  "unit": "g"
+                },
+                "protein": {
+                  "value": 0.8,
+                  "unit": "g"
+                },
+                "salt": {
+                  "value": 0.5,
+                  "unit": "g"
+                }
+              }
+            }
+          ],
+          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/6-7/6cs2m1941_000604.jpg?v=1",
           "assessment": {
-            "status": "insufficient",
-            "verdict": "nicht beurteilbar",
-            "score": null,
-            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
-            "model": null,
-            "input_hash": "ae80af5355bf74a293b4cddadbb14fc74e770dd84dbc0eb34c8399a308348d33"
+            "status": "rated",
+            "verdict": "weniger passend",
+            "score": 1,
+            "reason": "Der Plan weist 0,8 g gesättigte Fettsäuren je 100 g aus.",
+            "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
+            "input_hash": "9d2aee39952e12d6408b492978ea868f46c4745b12fad5a30034914b43f8002c"
           }
         },
         {
@@ -1014,26 +1070,82 @@
           }
         },
         {
-          "id": "eb4441d1ce36f1c495",
-          "name": "Tagesgemüse",
+          "id": "a92f3831ab521cc04b",
+          "name": "Rahmblumenkohl",
           "category": "BEILAGE",
           "is_main": false,
           "dietary": "unknown",
           "labels": [],
-          "declarations": [],
+          "declarations": [
+            {
+              "code": "So",
+              "label": "Soja"
+            },
+            {
+              "code": "La",
+              "label": "Milch und Laktose"
+            },
+            {
+              "code": "Sl",
+              "label": "Sellerie"
+            },
+            {
+              "code": "GlW",
+              "label": "Weizen"
+            }
+          ],
           "price": {
             "student_cents": 99,
             "basis": "portion"
           },
-          "nutrition": [],
-          "photo": null,
+          "nutrition": [
+            {
+              "basis": "100g",
+              "source_basis": "100 g",
+              "values": {
+                "energy_kj": {
+                  "value": 309.6,
+                  "unit": "kJ"
+                },
+                "energy_kcal": {
+                  "value": 74.0,
+                  "unit": "kcal"
+                },
+                "fat": {
+                  "value": 5.1,
+                  "unit": "g"
+                },
+                "saturated_fat": {
+                  "value": 2.6,
+                  "unit": "g"
+                },
+                "carbohydrates": {
+                  "value": 4.2,
+                  "unit": "g"
+                },
+                "sugars": {
+                  "value": 2.3,
+                  "unit": "g"
+                },
+                "protein": {
+                  "value": 2.5,
+                  "unit": "g"
+                },
+                "salt": {
+                  "value": 0.3,
+                  "unit": "g"
+                }
+              }
+            }
+          ],
+          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/4-5/11r19n2n4_000050.jpg?v=1",
           "assessment": {
-            "status": "insufficient",
-            "verdict": "nicht beurteilbar",
-            "score": null,
-            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
+            "status": "rated",
+            "verdict": "teilweise passend",
+            "score": 2,
+            "reason": "Der Speiseplan nennt „blumenkohl“. Der Plan weist 2,5 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "2587942529379f1471121b22ac6afc25de7158e5b3b3ae8da564459ebdd7f221"
+            "input_hash": "c9145c56101751bf4cd63fe62dd58be2ba860d8e1856b367711a4b8be2387345"
           }
         },
         {
@@ -1328,26 +1440,70 @@
       "source_pdf": "https://sws2.maxmanager.xyz/assets/pdf/wochenplaene/mensa-esslingen-flandernstrasse_2026-11-30.pdf",
       "items": [
         {
-          "id": "a10aac0076a5e05b5d",
-          "name": "Tagessuppe",
+          "id": "1bb547c2d9ede6261f",
+          "name": "Tomatensuppe",
           "category": "VORSPEISE",
           "is_main": false,
           "dietary": "unknown",
           "labels": [],
-          "declarations": [],
+          "declarations": [
+            {
+              "code": "Sl",
+              "label": "Sellerie"
+            }
+          ],
           "price": {
             "student_cents": 99,
             "basis": "portion"
           },
-          "nutrition": [],
-          "photo": null,
+          "nutrition": [
+            {
+              "basis": "100g",
+              "source_basis": "100 g",
+              "values": {
+                "energy_kj": {
+                  "value": 159.0,
+                  "unit": "kJ"
+                },
+                "energy_kcal": {
+                  "value": 38.0,
+                  "unit": "kcal"
+                },
+                "fat": {
+                  "value": 1.3,
+                  "unit": "g"
+                },
+                "saturated_fat": {
+                  "value": 0.2,
+                  "unit": "g"
+                },
+                "carbohydrates": {
+                  "value": 5.1,
+                  "unit": "g"
+                },
+                "sugars": {
+                  "value": 3.3,
+                  "unit": "g"
+                },
+                "protein": {
+                  "value": 0.9,
+                  "unit": "g"
+                },
+                "salt": {
+                  "value": 0.3,
+                  "unit": "g"
+                }
+              }
+            }
+          ],
+          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/2-3/000330.jpg?v=1",
           "assessment": {
-            "status": "insufficient",
-            "verdict": "nicht beurteilbar",
-            "score": null,
-            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
-            "model": null,
-            "input_hash": "ae80af5355bf74a293b4cddadbb14fc74e770dd84dbc0eb34c8399a308348d33"
+            "status": "rated",
+            "verdict": "teilweise passend",
+            "score": 2,
+            "reason": "Der Speiseplan nennt „Tomaten“. Der Plan weist 0,9 g Eiweiß je 100 g aus.",
+            "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
+            "input_hash": "7bc612bbf275b00863e9f1a1aac0ead5e9a822d61d259e3541aef2c8b8db91bf"
           }
         },
         {
@@ -1735,26 +1891,70 @@
           }
         },
         {
-          "id": "eb4441d1ce36f1c495",
-          "name": "Tagesgemüse",
+          "id": "b55296786a6abcf140",
+          "name": "Karotten-Erbsen-Gemüse",
           "category": "BEILAGE",
           "is_main": false,
           "dietary": "unknown",
           "labels": [],
-          "declarations": [],
+          "declarations": [
+            {
+              "code": "Sl",
+              "label": "Sellerie"
+            }
+          ],
           "price": {
             "student_cents": 99,
             "basis": "portion"
           },
-          "nutrition": [],
-          "photo": null,
+          "nutrition": [
+            {
+              "basis": "100g",
+              "source_basis": "100 g",
+              "values": {
+                "energy_kj": {
+                  "value": 296.2,
+                  "unit": "kJ"
+                },
+                "energy_kcal": {
+                  "value": 71.0,
+                  "unit": "kcal"
+                },
+                "fat": {
+                  "value": 2.3,
+                  "unit": "g"
+                },
+                "saturated_fat": {
+                  "value": 1.1,
+                  "unit": "g"
+                },
+                "carbohydrates": {
+                  "value": 7.4,
+                  "unit": "g"
+                },
+                "sugars": {
+                  "value": 5.0,
+                  "unit": "g"
+                },
+                "protein": {
+                  "value": 3.2,
+                  "unit": "g"
+                },
+                "salt": {
+                  "value": 0.4,
+                  "unit": "g"
+                }
+              }
+            }
+          ],
+          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/4-5/cm9nrcm18_000053.jpg?v=1",
           "assessment": {
-            "status": "insufficient",
-            "verdict": "nicht beurteilbar",
-            "score": null,
-            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
+            "status": "rated",
+            "verdict": "teilweise passend",
+            "score": 2,
+            "reason": "Der Plan weist 3,2 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "2587942529379f1471121b22ac6afc25de7158e5b3b3ae8da564459ebdd7f221"
+            "input_hash": "da564ffccab72fd434dd997de0d7129ccb8cdf91415e8842f7ac99b460192d1d"
           }
         },
         {
@@ -6383,5 +6583,5 @@
       ]
     }
   ],
-  "last_success_at": "2026-11-29T00:36:43+00:00"
+  "last_success_at": "2026-12-02T15:37:54+00:00"
 }
