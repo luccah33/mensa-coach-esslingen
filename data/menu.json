@@ -3372,8 +3372,12 @@
           "name": "Schupfnudel-Pfanne mit Zucchini, Paprika und Chilidip",
           "category": "VEGANER RENNER",
           "is_main": true,
-          "dietary": "unknown",
+          "dietary": "vegan",
           "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            },
             {
               "code": "VR",
               "label": "Veganer Renner"
@@ -3444,7 +3448,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Zucchini“ und „Paprika“. Der Plan weist 2,9 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "d25cba7ea3df1ba4a5e0cdf0bdaef615d869449bf6af5f9482835d09fb57b233"
+            "input_hash": "056f03daca41b79cbb6fc6fde35285e02ed70133935d3dc91b4781d7b07f6b95"
           }
         },
         {
@@ -3452,8 +3456,13 @@
           "name": "Allgäuer Käsespätzle mit Zwiebelschmelze",
           "category": "HAUPTGERICHT",
           "is_main": true,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegetarian",
+          "labels": [
+            {
+              "code": "V",
+              "label": "vegetarisch"
+            }
+          ],
           "declarations": [
             {
               "code": "Ei",
@@ -3523,7 +3532,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Zwiebel“. Der Plan weist 8 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "53e625380bf3373c0d425d3f2b0bb6dca41b382712d257648d141c3e84913580"
+            "input_hash": "ef324ac2f1005109753939df92747cfdb518fbc7332770b2330480f44ea05cdc"
           }
         },
         {
@@ -3670,8 +3679,13 @@
           "name": "Beilagensalat",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [],
           "price": {
             "student_cents": 99,
@@ -3724,7 +3738,7 @@
             "score": 1,
             "reason": "Der Plan weist 0,1 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "7c90409b9f7b0aef7f532f13ee88ff93b7675b1d5467e19251b1dcbe215f0347"
+            "input_hash": "17db402c03f2b6f15a0fa6e27c80b0764df2dce757516f6018f24d867b823031"
           }
         },
         {
@@ -3810,8 +3824,12 @@
           "name": "Chili sin Carne und Reis",
           "category": "VEGANER RENNER",
           "is_main": true,
-          "dietary": "unknown",
+          "dietary": "vegan",
           "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            },
             {
               "code": "VR",
               "label": "Veganer Renner"
@@ -3878,7 +3896,7 @@
             "score": 1,
             "reason": "Der Plan weist 0,6 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "d36d989c5fca31472a9e33635033d87e3735b4b78bfff26d03c6bf55652fa871"
+            "input_hash": "babf541afdfecb25b8de5b7ca815900a5ca48f13befd618273de3616749aec59"
           }
         },
         {
@@ -3886,8 +3904,13 @@
           "name": "Schweinebraten mit Bratensauce , Rotkraut und Kartoffelknödel",
           "category": "HAUPTGERICHT",
           "is_main": true,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "other",
+          "labels": [
+            {
+              "code": "S",
+              "label": "Schwein"
+            }
+          ],
           "declarations": [
             {
               "code": "8",
@@ -3949,7 +3972,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Rotkraut“. Der Plan weist 7,2 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "7d1d8207270d97fb8d15e4fd7705cecedb8f7068ac7d44364b177b7891c1e5d8"
+            "input_hash": "c5869ed16e3eccd40152ff6db991ce532c22a23a6e127ea1e6acc2cde43b5203"
           }
         },
         {
@@ -3957,8 +3980,13 @@
           "name": "Ofenkartoffel mit veganem Sour Creme Dip und Salat",
           "category": "HAUPTGERICHT",
           "is_main": true,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [
             {
               "code": "So",
@@ -4024,7 +4052,7 @@
             "score": 1,
             "reason": "Der Plan weist 0,3 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "4c0afac6ba4fe032586aa3fdb76b79c78cfafeeed35570f82d2c75febe5d02aa"
+            "input_hash": "7a7b39959ab1d31c5f6c5192581765279f858d284bf10ef3419dbd66891a2f2a"
           }
         },
         {
@@ -4144,12 +4172,17 @@
           }
         },
         {
-          "id": "d44c2c4abd8db0e29e",
-          "name": "Rotkraut",
+          "id": "7febdb9b202ce06fbd",
+          "name": ", Rotkraut",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [
             {
               "code": "8",
@@ -4211,7 +4244,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Rotkraut“. Der Plan weist 1,1 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "94a7aaa1506bf421e28403d4aaff95d2f6a46e78a3aba95a1c86f19f76ea32e0"
+            "input_hash": "0f3e5befd17cd23dd395d78f9dc05e00a5aba3a3a04cafbb65e5a4b19662cfe2"
           }
         },
         {
@@ -4219,8 +4252,13 @@
           "name": "Kartoffelknödel",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [],
           "price": {
             "student_cents": 129,
@@ -4273,7 +4311,7 @@
             "score": 1,
             "reason": "Der Plan weist 0 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "68648f901084407a3c804f4dab65fb86c6ea4d60397bf08142402bbb4b982a6c"
+            "input_hash": "fef00770517703f1b9e56b6157fdbf53c82a7220523ed9b64d146e1b6c635871"
           }
         },
         {
@@ -4281,8 +4319,13 @@
           "name": "Reis",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [],
           "price": {
             "student_cents": 109,
@@ -4335,7 +4378,7 @@
             "score": 1,
             "reason": "Der Plan weist 1,5 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "7c6c4ebe3f964404c92e916f602119b384b502a2be57285a6c745467d7744a22"
+            "input_hash": "b5e7d1da47da1051960877724818a2cab96e9318b593b328bd6eeb233147044a"
           }
         },
         {
@@ -4343,8 +4386,13 @@
           "name": "Beilagensalat",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [],
           "price": {
             "student_cents": 99,
@@ -4397,7 +4445,7 @@
             "score": 1,
             "reason": "Der Plan weist 0,1 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "7c90409b9f7b0aef7f532f13ee88ff93b7675b1d5467e19251b1dcbe215f0347"
+            "input_hash": "17db402c03f2b6f15a0fa6e27c80b0764df2dce757516f6018f24d867b823031"
           }
         },
         {
@@ -4405,8 +4453,13 @@
           "name": "Käsesahne Creme",
           "category": "DESSERT",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegetarian",
+          "labels": [
+            {
+              "code": "V",
+              "label": "vegetarisch"
+            }
+          ],
           "declarations": [
             {
               "code": "La",
@@ -4464,7 +4517,7 @@
             "score": 1,
             "reason": "Der Plan weist 1,8 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "ee2ba90cf77d36fc37039bd26ce5175458b46bc29720a4a340f80562dec51b1b"
+            "input_hash": "ecd8d1a26dd6c441855d6ac7966c0381d0521a13c82ad840b1642b85dd47fbc7"
           }
         }
       ]
@@ -4501,8 +4554,12 @@
           "name": "Penne an Tomatensugo mit Kräutern",
           "category": "VEGANER RENNER",
           "is_main": true,
-          "dietary": "unknown",
+          "dietary": "vegan",
           "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            },
             {
               "code": "VR",
               "label": "Veganer Renner"
@@ -4569,7 +4626,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Tomaten“. Der Plan weist 4,6 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "0dfb86e82bcdd1ef9bb6f2a73ea52a031b1ba52cc04607f24dde038a65de8ca3"
+            "input_hash": "30db262d2ed24eabdcff0637faa25561b5fbdcd169204ebad9e215068c9cbf50"
           }
         },
         {
@@ -4880,8 +4937,13 @@
           "name": "Penne",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [
             {
               "code": "GlW",
@@ -4939,7 +5001,7 @@
             "score": 1,
             "reason": "Der Plan weist 2,1 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "742498359e2a4e25ddf31a3be3a53fedb973a88a7b571a2ac1fb46026e666392"
+            "input_hash": "daa1407128b9980fa1e50c43d5cc0d36511421d6f2ec1e85a150b9bf1b17716c"
           }
         },
         {
@@ -5027,8 +5089,13 @@
           "name": "Beilagensalat",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [],
           "price": {
             "student_cents": 99,
@@ -5081,7 +5148,7 @@
             "score": 1,
             "reason": "Der Plan weist 0,1 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "7c90409b9f7b0aef7f532f13ee88ff93b7675b1d5467e19251b1dcbe215f0347"
+            "input_hash": "17db402c03f2b6f15a0fa6e27c80b0764df2dce757516f6018f24d867b823031"
           }
         },
         {
@@ -5089,8 +5156,13 @@
           "name": "Buttermilchdessert Mango",
           "category": "DESSERT",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegetarian",
+          "labels": [
+            {
+              "code": "V",
+              "label": "vegetarisch"
+            }
+          ],
           "declarations": [
             {
               "code": "La",
@@ -5148,7 +5220,7 @@
             "score": 1,
             "reason": "Der Plan weist 2,3 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "f74e4037e3c9fae37f5297ae69f21d36018198342a1149b9a6c779f45af9b6bd"
+            "input_hash": "f4e767037bd5d622e3e47d2e6decccef44fcec569cd4c4f386003ed2f6df3784"
           }
         }
       ]
@@ -5185,8 +5257,12 @@
           "name": "Grünkernragout mit Kichererbsen und Dinkelvollkornbrötchen",
           "category": "VEGANER RENNER",
           "is_main": true,
-          "dietary": "unknown",
+          "dietary": "vegan",
           "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            },
             {
               "code": "VR",
               "label": "Veganer Renner"
@@ -5265,7 +5341,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Kichererbsen“ und „vollkorn“. Der Plan weist 3,6 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "06d4b5bc31e9ae1c1c2471fbfa53d1e84412c53b7ea21ff0f1b9020cf494d308"
+            "input_hash": "88cbd36c6e381eca9a421fbd4a962a12493b17945b714bb7a438988093e51db3"
           }
         },
         {
@@ -5273,8 +5349,13 @@
           "name": "Gnocchi- Gemüsepfanne mit mariniertem Tofu und Tomatensauce",
           "category": "HAUPTGERICHT",
           "is_main": true,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [
             {
               "code": "So",
@@ -5340,7 +5421,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Tofu“ und „Gemüse“. Der Plan weist 6,9 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "84299de58b0162f8957be81bdd4980cde43a8155c3d76b00e1615eac15b44bc5"
+            "input_hash": "7eb8106635a19e40a8b3a78b6c98ecd6aa0e0e5767e7172aeb14c3749207a189"
           }
         },
         {
@@ -5579,8 +5660,13 @@
           "name": "Salzkartoffeln",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [
             {
               "code": "Sw",
@@ -5638,7 +5724,7 @@
             "score": 1,
             "reason": "Der Plan weist 0 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "c97d036b30479d14965621a5b226f90816fb2c36493d904767a514d0e0cb3a98"
+            "input_hash": "b82d092bdf817dbefe86edd891fd07c6b05e11db278f4675316ce8a36bd39c49"
           }
         },
         {
@@ -5646,8 +5732,13 @@
           "name": "Beilagensalat",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [],
           "price": {
             "student_cents": 99,
@@ -5700,7 +5791,7 @@
             "score": 1,
             "reason": "Der Plan weist 0,1 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "7c90409b9f7b0aef7f532f13ee88ff93b7675b1d5467e19251b1dcbe215f0347"
+            "input_hash": "17db402c03f2b6f15a0fa6e27c80b0764df2dce757516f6018f24d867b823031"
           }
         },
         {
@@ -5708,8 +5799,13 @@
           "name": "Vegane Waldbeerencreme",
           "category": "DESSERT",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [],
           "price": {
             "student_cents": 129,
@@ -5762,7 +5858,7 @@
             "score": 1,
             "reason": "Der Plan weist 19,5 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "185cb5999556e9bbfce3315df067f4a5d5134ca556082e19e1de2d88dfa04cd4"
+            "input_hash": "36d7e98bc4d047186d332369409d676da2256319ec075d1dc757dd03d330a398"
           }
         }
       ]
@@ -5799,8 +5895,12 @@
           "name": "Spaghetti mit Sojabolognese",
           "category": "VEGANER RENNER",
           "is_main": true,
-          "dietary": "unknown",
+          "dietary": "vegan",
           "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            },
             {
               "code": "VR",
               "label": "Veganer Renner"
@@ -5871,7 +5971,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Soja“. Der Plan weist 8,2 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "22d6f235f4e8d2db62ca7ac830f60eafaac56c6c6bdcd5d186351066daf7b145"
+            "input_hash": "34a402e6e06194398b5f0e1d3ec52805a04a45f0d233a1100a039037f8c56a8e"
           }
         },
         {
@@ -6126,8 +6226,13 @@
           "name": "Salzkartoffeln",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [
             {
               "code": "Sw",
@@ -6185,7 +6290,7 @@
             "score": 1,
             "reason": "Der Plan weist 0 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "c97d036b30479d14965621a5b226f90816fb2c36493d904767a514d0e0cb3a98"
+            "input_hash": "b82d092bdf817dbefe86edd891fd07c6b05e11db278f4675316ce8a36bd39c49"
           }
         },
         {
@@ -6193,8 +6298,13 @@
           "name": "Beilagensalat",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [],
           "price": {
             "student_cents": 99,
@@ -6247,7 +6357,7 @@
             "score": 1,
             "reason": "Der Plan weist 0,1 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "7be0085bd11686cd5054749292a9b2d76d16799bbc5fa752b14875fe1f0113d9"
+            "input_hash": "8a6c6aba62ba43eac5d4be6b87a1a65b91fa356f2a4c3c1f5628a2f490b9c0bb"
           }
         },
         {
@@ -6332,5 +6442,5 @@
       ]
     }
   ],
-  "last_success_at": "2026-12-05T01:47:14+00:00"
+  "last_success_at": "2026-12-08T06:27:26+00:00"
 }
