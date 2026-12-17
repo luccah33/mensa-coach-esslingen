@@ -55,7 +55,7 @@
               "source_basis": "100 g",
               "values": {
                 "energy_kj": {
-                  "value": 228.8,
+                  "value": 229.1,
                   "unit": "kJ"
                 },
                 "energy_kcal": {
@@ -96,7 +96,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Gemüse“. Der Plan weist 0,7 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "bf5a7503e728241e934c17ee341b19fba9486c8f7238b2772189a33a4de7f564"
+            "input_hash": "00d8ab9b5c2ad7d7fed2ac0e9a039979a286c121545f21cb063d5416a7b93699"
           }
         },
         {
@@ -577,26 +577,83 @@
       "source_pdf": "https://sws2.maxmanager.xyz/assets/pdf/wochenplaene/mensa-esslingen-flandernstrasse_2026-12-14.pdf",
       "items": [
         {
-          "id": "a10aac0076a5e05b5d",
-          "name": "Tagessuppe",
+          "id": "1c734564f5ccb03fc9",
+          "name": "Selleriecremesuppe",
           "category": "VORSPEISE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
-          "declarations": [],
+          "dietary": "vegetarian",
+          "labels": [
+            {
+              "code": "V",
+              "label": "vegetarisch"
+            }
+          ],
+          "declarations": [
+            {
+              "code": "La",
+              "label": "Milch und Laktose"
+            },
+            {
+              "code": "Sl",
+              "label": "Sellerie"
+            },
+            {
+              "code": "Sw",
+              "label": "Schwefeldioxid (\"SO2\") und Sulfite (> 10mg/kg oder 10mg/l, als SO2)"
+            }
+          ],
           "price": {
             "student_cents": 99,
             "basis": "portion"
           },
-          "nutrition": [],
+          "nutrition": [
+            {
+              "basis": "100g",
+              "source_basis": "100 g",
+              "values": {
+                "energy_kj": {
+                  "value": 248.8,
+                  "unit": "kJ"
+                },
+                "energy_kcal": {
+                  "value": 59.0,
+                  "unit": "kcal"
+                },
+                "fat": {
+                  "value": 4.1,
+                  "unit": "g"
+                },
+                "saturated_fat": {
+                  "value": 2.4,
+                  "unit": "g"
+                },
+                "carbohydrates": {
+                  "value": 3.9,
+                  "unit": "g"
+                },
+                "sugars": {
+                  "value": 0.5,
+                  "unit": "g"
+                },
+                "protein": {
+                  "value": 1.1,
+                  "unit": "g"
+                },
+                "salt": {
+                  "value": 0.3,
+                  "unit": "g"
+                }
+              }
+            }
+          ],
           "photo": null,
           "assessment": {
-            "status": "insufficient",
-            "verdict": "nicht beurteilbar",
-            "score": null,
-            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
-            "model": null,
-            "input_hash": "ae80af5355bf74a293b4cddadbb14fc74e770dd84dbc0eb34c8399a308348d33"
+            "status": "rated",
+            "verdict": "teilweise passend",
+            "score": 2,
+            "reason": "Der Speiseplan nennt „Sellerie“. Der Plan weist 1,1 g Eiweiß je 100 g aus.",
+            "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
+            "input_hash": "d4e13f8a3bfb2bd39bcc958ca84151b2f8255b4769ebe5211761067df6db2fc8"
           }
         },
         {
@@ -745,7 +802,7 @@
               }
             }
           ],
-          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/4-5/000429000219000014.jpg?v=1",
+          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/4-5/cn173eccs_2026-03_gas_ersatz_speisefoto_teller-flach-v1.jpg?v=1",
           "assessment": {
             "status": "rated",
             "verdict": "teilweise passend",
@@ -952,8 +1009,8 @@
           }
         },
         {
-          "id": "7febdb9b202ce06fbd",
-          "name": ", Rotkraut",
+          "id": "d44c2c4abd8db0e29e",
+          "name": "Rotkraut",
           "category": "BEILAGE",
           "is_main": false,
           "dietary": "vegan",
@@ -1024,7 +1081,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Rotkraut“. Der Plan weist 1,1 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "0f3e5befd17cd23dd395d78f9dc05e00a5aba3a3a04cafbb65e5a4b19662cfe2"
+            "input_hash": "50ece9a26c29a890cfc1bc4404dec8580a794282bf27dd25e7618602f36481fd"
           }
         },
         {
@@ -1229,21 +1286,20 @@
           }
         },
         {
-          "id": "4c67bf90c4cdcca81e",
-          "name": "Käsesahne Creme",
+          "id": "c96877f18cf537573f",
+          "name": "Weißes Mousse au chocolat",
           "category": "DESSERT",
           "is_main": false,
-          "dietary": "vegetarian",
-          "labels": [
-            {
-              "code": "V",
-              "label": "vegetarisch"
-            }
-          ],
+          "dietary": "unknown",
+          "labels": [],
           "declarations": [
             {
               "code": "La",
               "label": "Milch und Laktose"
+            },
+            {
+              "code": "GeR",
+              "label": "(GeR) enthält Rindergelatine"
             }
           ],
           "price": {
@@ -1256,48 +1312,48 @@
               "source_basis": "100 g",
               "values": {
                 "energy_kj": {
-                  "value": 526.6,
+                  "value": 566.1,
                   "unit": "kJ"
                 },
                 "energy_kcal": {
-                  "value": 126.0,
+                  "value": 135.0,
                   "unit": "kcal"
                 },
                 "fat": {
-                  "value": 2.5,
+                  "value": 6.1,
                   "unit": "g"
                 },
                 "saturated_fat": {
-                  "value": 1.8,
+                  "value": 4.4,
                   "unit": "g"
                 },
                 "carbohydrates": {
-                  "value": 17.2,
+                  "value": 15.9,
                   "unit": "g"
                 },
                 "sugars": {
-                  "value": 14.6,
+                  "value": 13.6,
                   "unit": "g"
                 },
                 "protein": {
-                  "value": 7.5,
+                  "value": 4.0,
                   "unit": "g"
                 },
                 "salt": {
-                  "value": 0.1,
+                  "value": 0.2,
                   "unit": "g"
                 }
               }
             }
           ],
-          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/0-1/crc25enrs_000121.jpg?v=1",
+          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/0-1/692mnm464_000117.jpg?v=1",
           "assessment": {
             "status": "rated",
             "verdict": "weniger passend",
             "score": 1,
-            "reason": "Der Plan weist 1,8 g gesättigte Fettsäuren je 100 g aus.",
+            "reason": "Der Plan weist 4,4 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "ecd8d1a26dd6c441855d6ac7966c0381d0521a13c82ad840b1642b85dd47fbc7"
+            "input_hash": "14cef0d6d527edaa5d1f3d491c4642d110b7953ccd22b267e15488bdd208005b"
           }
         }
       ]
@@ -1307,26 +1363,83 @@
       "source_pdf": "https://sws2.maxmanager.xyz/assets/pdf/wochenplaene/mensa-esslingen-flandernstrasse_2026-12-14.pdf",
       "items": [
         {
-          "id": "a10aac0076a5e05b5d",
-          "name": "Tagessuppe",
+          "id": "7ead6f19b9f07aca2a",
+          "name": "Kürbissuppe",
           "category": "VORSPEISE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
-          "declarations": [],
+          "dietary": "vegetarian",
+          "labels": [
+            {
+              "code": "V",
+              "label": "vegetarisch"
+            }
+          ],
+          "declarations": [
+            {
+              "code": "La",
+              "label": "Milch und Laktose"
+            },
+            {
+              "code": "Sl",
+              "label": "Sellerie"
+            },
+            {
+              "code": "GlW",
+              "label": "Weizen"
+            }
+          ],
           "price": {
             "student_cents": 99,
             "basis": "portion"
           },
-          "nutrition": [],
-          "photo": null,
+          "nutrition": [
+            {
+              "basis": "100g",
+              "source_basis": "100 g",
+              "values": {
+                "energy_kj": {
+                  "value": 188.8,
+                  "unit": "kJ"
+                },
+                "energy_kcal": {
+                  "value": 45.0,
+                  "unit": "kcal"
+                },
+                "fat": {
+                  "value": 3.6,
+                  "unit": "g"
+                },
+                "saturated_fat": {
+                  "value": 2.0,
+                  "unit": "g"
+                },
+                "carbohydrates": {
+                  "value": 2.6,
+                  "unit": "g"
+                },
+                "sugars": {
+                  "value": 0.7,
+                  "unit": "g"
+                },
+                "protein": {
+                  "value": 0.6,
+                  "unit": "g"
+                },
+                "salt": {
+                  "value": 0.2,
+                  "unit": "g"
+                }
+              }
+            }
+          ],
+          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/2-3/se4r928m3_000324.jpg?v=1",
           "assessment": {
-            "status": "insufficient",
-            "verdict": "nicht beurteilbar",
-            "score": null,
-            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
-            "model": null,
-            "input_hash": "ae80af5355bf74a293b4cddadbb14fc74e770dd84dbc0eb34c8399a308348d33"
+            "status": "rated",
+            "verdict": "teilweise passend",
+            "score": 2,
+            "reason": "Der Speiseplan nennt „Kürbis“. Der Plan weist 0,6 g Eiweiß je 100 g aus.",
+            "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
+            "input_hash": "701246f42b227978504697cfcb96f40c898e5210456cc63159e92bc637e47192"
           }
         },
         {
@@ -1690,26 +1803,75 @@
           }
         },
         {
-          "id": "eb4441d1ce36f1c495",
-          "name": "Tagesgemüse",
+          "id": "5951a2923dd21e22b8",
+          "name": "Mais-Paprika-Gemüse",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
-          "declarations": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
+          "declarations": [
+            {
+              "code": "Sl",
+              "label": "Sellerie"
+            }
+          ],
           "price": {
             "student_cents": 99,
             "basis": "portion"
           },
-          "nutrition": [],
+          "nutrition": [
+            {
+              "basis": "100g",
+              "source_basis": "100 g",
+              "values": {
+                "energy_kj": {
+                  "value": 354.8,
+                  "unit": "kJ"
+                },
+                "energy_kcal": {
+                  "value": 85.0,
+                  "unit": "kcal"
+                },
+                "fat": {
+                  "value": 3.2,
+                  "unit": "g"
+                },
+                "saturated_fat": {
+                  "value": 1.4,
+                  "unit": "g"
+                },
+                "carbohydrates": {
+                  "value": 10.5,
+                  "unit": "g"
+                },
+                "sugars": {
+                  "value": 7.4,
+                  "unit": "g"
+                },
+                "protein": {
+                  "value": 2.2,
+                  "unit": "g"
+                },
+                "salt": {
+                  "value": 0.3,
+                  "unit": "g"
+                }
+              }
+            }
+          ],
           "photo": null,
           "assessment": {
-            "status": "insufficient",
-            "verdict": "nicht beurteilbar",
-            "score": null,
-            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
+            "status": "rated",
+            "verdict": "teilweise passend",
+            "score": 2,
+            "reason": "Der Speiseplan nennt „Paprika“ und „Gemüse“. Der Plan weist 2,2 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "2587942529379f1471121b22ac6afc25de7158e5b3b3ae8da564459ebdd7f221"
+            "input_hash": "bd00af6a95cb416242ec1bbbd5bb173306c52d13ad2dcf3058c3e50a47e57f16"
           }
         },
         {
@@ -2575,18 +2737,18 @@
           }
         },
         {
-          "id": "5d0d5b82fe05dee9f6",
-          "name": "Vegane Waldbeerencreme",
+          "id": "0c8889896a08512b73",
+          "name": "Himbeerjoghurt",
           "category": "DESSERT",
           "is_main": false,
-          "dietary": "vegan",
-          "labels": [
+          "dietary": "unknown",
+          "labels": [],
+          "declarations": [
             {
-              "code": "VG",
-              "label": "vegan"
+              "code": "La",
+              "label": "Milch und Laktose"
             }
           ],
-          "declarations": [],
           "price": {
             "student_cents": 129,
             "basis": "portion"
@@ -2597,48 +2759,48 @@
               "source_basis": "100 g",
               "values": {
                 "energy_kj": {
-                  "value": 956.0,
+                  "value": 321.7,
                   "unit": "kJ"
                 },
                 "energy_kcal": {
-                  "value": 228.0,
+                  "value": 77.0,
                   "unit": "kcal"
                 },
                 "fat": {
-                  "value": 19.6,
+                  "value": 2.8,
                   "unit": "g"
                 },
                 "saturated_fat": {
-                  "value": 19.5,
+                  "value": 1.8,
                   "unit": "g"
                 },
                 "carbohydrates": {
-                  "value": 12.8,
+                  "value": 8.8,
                   "unit": "g"
                 },
                 "sugars": {
-                  "value": 11.4,
+                  "value": 8.8,
                   "unit": "g"
                 },
                 "protein": {
-                  "value": 0.5,
+                  "value": 2.7,
                   "unit": "g"
                 },
                 "salt": {
-                  "value": 0.0,
+                  "value": 0.1,
                   "unit": "g"
                 }
               }
             }
           ],
-          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/2-3/76m19486s_003367.jpg?v=1",
+          "photo": null,
           "assessment": {
             "status": "rated",
             "verdict": "weniger passend",
             "score": 1,
-            "reason": "Der Plan weist 19,5 g gesättigte Fettsäuren je 100 g aus.",
+            "reason": "Der Plan weist 1,8 g gesättigte Fettsäuren je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "36d7e98bc4d047186d332369409d676da2256319ec075d1dc757dd03d330a398"
+            "input_hash": "a490f6955827b742d0fd88c7c4735c691d429e8d65bc17ca500f666ace9343b9"
           }
         }
       ]
@@ -3141,82 +3303,31 @@
           }
         },
         {
-          "id": "d2d58bf96003724cc5",
-          "name": "Mousse mit Mango- Joghurt- Geschmack",
+          "id": "49bff9ff52778b7642",
+          "name": "Waldbeerjoghurt",
           "category": "DESSERT",
           "is_main": false,
           "dietary": "unknown",
           "labels": [],
           "declarations": [
             {
-              "code": "Ei",
-              "label": "Ei"
-            },
-            {
               "code": "La",
               "label": "Milch und Laktose"
-            },
-            {
-              "code": "NuH",
-              "label": "Haselnüsse"
-            },
-            {
-              "code": "GeR",
-              "label": "(GeR) enthält Rindergelatine"
             }
           ],
           "price": {
             "student_cents": 129,
             "basis": "portion"
           },
-          "nutrition": [
-            {
-              "basis": "100g",
-              "source_basis": "100 g",
-              "values": {
-                "energy_kj": {
-                  "value": 588.9,
-                  "unit": "kJ"
-                },
-                "energy_kcal": {
-                  "value": 141.0,
-                  "unit": "kcal"
-                },
-                "fat": {
-                  "value": 4.6,
-                  "unit": "g"
-                },
-                "saturated_fat": {
-                  "value": 3.1,
-                  "unit": "g"
-                },
-                "carbohydrates": {
-                  "value": 19.7,
-                  "unit": "g"
-                },
-                "sugars": {
-                  "value": 15.4,
-                  "unit": "g"
-                },
-                "protein": {
-                  "value": 4.4,
-                  "unit": "g"
-                },
-                "salt": {
-                  "value": 0.2,
-                  "unit": "g"
-                }
-              }
-            }
-          ],
-          "photo": "https://sws2.maxmanager.xyz/assets/fotos/musikhochschule/Speisefotos/0-1/rs9nr1987_000123.jpg?v=1",
+          "nutrition": [],
+          "photo": null,
           "assessment": {
-            "status": "rated",
-            "verdict": "weniger passend",
-            "score": 1,
-            "reason": "Der Plan weist 3,1 g gesättigte Fettsäuren je 100 g aus.",
-            "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "e7fadfe6ece160773b65cf3175a5868257bf46b929fdf8a2f4b9403fc6b55c3e"
+            "status": "insufficient",
+            "verdict": "nicht beurteilbar",
+            "score": null,
+            "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
+            "model": null,
+            "input_hash": "f9d42abe7172ec75849b5018a78a3aae54f276ff0aa7f3b1083cd6bbde80004b"
           }
         }
       ]
@@ -4179,5 +4290,5 @@
       ]
     }
   ],
-  "last_success_at": "2026-12-14T08:36:34+00:00"
+  "last_success_at": "2026-12-17T00:56:48+00:00"
 }
