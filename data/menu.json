@@ -496,8 +496,8 @@
           }
         },
         {
-          "id": "c2ca638b1fbd387612",
-          "name": "Heidelbeerjoghurt",
+          "id": "49bff9ff52778b7642",
+          "name": "Waldbeerjoghurt",
           "category": "DESSERT",
           "is_main": false,
           "dietary": "unknown",
@@ -520,7 +520,7 @@
             "score": null,
             "reason": "Die veröffentlichten Angaben reichen für eine qualitative Einordnung nicht aus.",
             "model": null,
-            "input_hash": "f3bc9bcb936e3e4b398f3c4efc17831bae4ea4380933fb75626c83c448c1e44a"
+            "input_hash": "fa60444e95ee2118bdf328c060915d69af7746ff0c36e344ca7c5fadca7ed6dd"
           }
         }
       ]
@@ -534,9 +534,18 @@
           "name": "Tomatensuppe",
           "category": "VORSPEISE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [
+            {
+              "code": "La",
+              "label": "Milch und Laktose"
+            },
             {
               "code": "Sl",
               "label": "Sellerie"
@@ -593,7 +602,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Tomaten“. Der Plan weist 0,9 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "e5b2d3893768044ce1d04a2b8e470435b772d0ee6c640ffb77ada9832bb8e01f"
+            "input_hash": "61aec4eca67a074b0c901ad1ba6b86b2c6e01e9ed804ca2aa33eb6790c59f19a"
           }
         },
         {
@@ -777,8 +786,13 @@
           "name": "Grüne Bohnen",
           "category": "BEILAGE",
           "is_main": false,
-          "dietary": "unknown",
-          "labels": [],
+          "dietary": "vegan",
+          "labels": [
+            {
+              "code": "VG",
+              "label": "vegan"
+            }
+          ],
           "declarations": [
             {
               "code": "Sl",
@@ -836,7 +850,7 @@
             "score": 2,
             "reason": "Der Speiseplan nennt „Bohnen“. Der Plan weist 2 g Eiweiß je 100 g aus.",
             "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170/Q4_K_M/r3",
-            "input_hash": "7314e3d3ed8db46894676e0b1a897d59b8bb8a148e1ad029c3d9dc71f21a79af"
+            "input_hash": "a87597ceff7846862fd2c0c1e27ed973942880f27001a03d4b5d99114ef1259b"
           }
         },
         {
@@ -1135,5 +1149,5 @@
       ]
     }
   ],
-  "last_success_at": "2026-12-20T22:21:22+00:00"
+  "last_success_at": "2026-12-22T23:49:54+00:00"
 }
